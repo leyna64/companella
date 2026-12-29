@@ -148,7 +148,9 @@ public class DanModelService : IDisposable
 			}
 
 			Logger.Info($"[DanModel] Raw output: {rawValue}");
-			return Math.Clamp(rawValue, _minDan, _maxDan);
+
+			// rawValue + 1 to fix alignment
+			return Math.Clamp(rawValue + 1f, _minDan, _maxDan);
 		}
 		catch (Exception ex)
 		{
