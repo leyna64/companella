@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2025 Leinadix
+Copyright (c) 2025 leyna64
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -22,6 +22,15 @@ SOFTWARE.
 
 ---
 
+Scope
+
+The MIT License above covers Companella's own source code and the dan
+classification model weights (dan_model.onnx). Third-party components,
+whether listed below or bundled with their own license file (such as the Noto
+fonts), are not covered by it and remain under their own terms.
+
+---
+
 Third-Party Notices
 
 Daniel — rice difficulty algorithm for osu!mania 4K
@@ -29,7 +38,7 @@ Copyright (c) 2026 TheBagelOfMan
 https://github.com/TheBagelOfMan/Daniel
 
 Companella includes a C# port of the Daniel strain calculator and dan mapping
-(Client/Companella/Services/Analysis/Daniel/). Used under the MIT License:
+(Companella/Services/Analysis/Daniel/). Used under the MIT License:
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -48,3 +57,72 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+MinaCalc - difficulty calculator from Etterna
+https://github.com/etternagame/etterna
+
+Companella includes MinaCalc (CompanellaTools/). Used under the following
+license:
+
+Copyright (c) 2016-2023 Etterna <etternadev@gmail.com>.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+---
+
+Prelude - part of YAVSRG / Interlude
+https://github.com/YAVSRG/YAVSRG
+
+Companella includes C# ports of Prelude's difficulty and pattern calculators
+(Companella/Services/Analysis/InterludeDifficultyService.cs and
+Companella/Services/Analysis/InterludePatterns/). Used under the following
+license:
+
+MIT License
+
+Copyright (c) 2024 percyqaz
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Star-Rating-Rebirth - osu!mania difficulty algorithm by sunnyxxy
+https://github.com/sunnyxxy/Star-Rating-Rebirth
+
+Companella/Services/Analysis/SunnyDifficultyService.cs is based on this
+algorithm. The upstream repository does not state a license, so the MIT
+License above does not grant any rights to this component.
